@@ -1,0 +1,5 @@
+openai:
+  base_url: "http://localhost:8080/v1"
+  api_key: "EMPTY"
+  model: "Nemotron-3-Nano-30B-A3B-UD-Q8_K_XL.gguf"
+  embedding_model: "nvidia/llama-nemotron-embed-vl-1b-v2"

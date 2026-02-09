@@ -1,0 +1,6 @@
+requests
+markitdown
+git+https://github.com/randerzander/pyreadability.git
+openai
+PyYAML
+lancedb
